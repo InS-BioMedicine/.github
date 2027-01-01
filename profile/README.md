@@ -41,7 +41,7 @@ By integrating open-source human proteogenomics (**CPTAC**), pharmacogenomic dru
 
 ## Collaboration & Inquiries
 
-We welcome academic, clinical, and translational collaborations—including biobank feasibility partnerships (**Vivli / GSK**, **SCRI**, **NCI NCTN Navigator / SWOG**), targeted FFPE mass spectrometry (PRM-MS) validation, and co-authorship on proteogenomic biomarker studies.
+We welcome academic, clinical, and translational collaborations—including targeted FFPE mass spectrometry (PRM-MS) validation, retrospective biomarker studies, and co-authorship on proteogenomic research.
 
 * **Organization:** [github.com/InS-BioMedicine](https://github.com/InS-BioMedicine)
 * **Contact:** `christian.ndofusu.mayemba@umontreal.ca`
